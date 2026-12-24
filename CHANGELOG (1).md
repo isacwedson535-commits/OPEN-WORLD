@@ -1,0 +1,21 @@
+# Changelog
+## 0.5.0 - 2026-12-24
+- Configuração do Firebase e progresso na nuvem (nuvem.js), testado só com Firebase simulado.
+## 0.4.1
+- Dragão e golem refeitos; cabelo e rosto nos personagens.
+## 0.4.0 - 2026-12-24
+- Herói configurável, pets em 4 raridades, falas com a voz do aparelho, Golem e Dragão, online com nomes, cores, pets e movimento suave.
+- Não testado em 3D, aparelho ou Firebase.
+## 0.3.0 - 2026-12-24
+- Goblins e chefe, ferreiro com 3 espadas, NPCs, 3 missões, poções, moedas e progresso salvo.
+- Rosto e cabelo do herói.
+- Código de login Google e posição online (exige Firebase).
+- Verificado só a sintaxe; não testado em 3D, aparelho ou Firebase.
+## 0.2.0 - 2026-12-24
+- Corrigido: áreas alagadas fora do rio, teleporte para a ponte, guarda-corpo sem colisão, altura diferente da malha, câmera atravessando casas e troncos.
+- Personagem: joelhos, mãos, ombreiras; idle, caminhada, corrida e salto.
+- Sons sintetizados (música, passos, combate, água, vento, pássaros, animais, interface) com volumes separados.
+- Sombras em tempo real, desligáveis; desligam sozinhas se o jogo ficar lento.
+- Verificado: sintaxe e funções de terreno. Não testado em navegador 3D nem em aparelho.
+## 0.1.0
+- Primeira versão jogável.
