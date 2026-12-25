@@ -1,0 +1,42 @@
+# Changelog
+## 1.2.0 - 2026-12-25
+- Capa de tecido com dobras e balanço; capa de Natal e gorro de Natal no editor.
+- Testado só sintaxe e execução com gráficos simulados.
+## 1.1.0 - 2026-12-24
+- Mapa maior, Covil do Dragão, Mina Antiga, Bosque dos Lobos; machado, picareta e mochila; queda de árvores; cabelo solto; rugidos; caminhada dos NPCs.
+- Testado só sintaxe e execução com gráficos simulados.
+## 1.0.0 - 2026-12-24
+- Tela inicial com login, editor de personagem com prévia, penteados, capas e pet inicial; mar com ondas e espuma; voz do aparelho mais natural; aparência dos jogadores online.
+- Testado só sintaxe e execução com gráficos simulados.
+## 0.9.0 - 2026-12-24
+- PWA instalável; espada nova; golpe e som sincronizados; tufo de cabelo com mola; martelo na bigorna com faíscas.
+- Testado: sintaxe, execução com gráficos simulados e arquivos do pacote. Não testado em aparelho.
+## 0.8.0 - 2026-12-24
+- Aldeões passeiam; NPCs, goblins, golem e dragão animados ao andar e parados.
+- Testado só sintaxe e execução com gráficos simulados.
+## 0.7.0 - 2026-12-24
+- Golem soca e arremessa o herói; texturas, céu em degradê, ondas e nova iluminação.
+- Testado só sintaxe e execução com gráficos simulados.
+## 0.6.0 - 2026-12-24
+- Olhos encaixados; botões em grade sem sobreposição; 3 poderes e defesa; fogo do dragão, magia dos goblins, partículas e impactos; Elara e Nico; montanhas.
+- Testado só sintaxe e execução com gráficos simulados.
+## 0.5.0 - 2026-12-24
+- Configuração do Firebase e progresso na nuvem (nuvem.js), testado só com Firebase simulado.
+## 0.4.1
+- Dragão e golem refeitos; cabelo e rosto nos personagens.
+## 0.4.0 - 2026-12-24
+- Herói configurável, pets em 4 raridades, falas com a voz do aparelho, Golem e Dragão, online com nomes, cores, pets e movimento suave.
+- Não testado em 3D, aparelho ou Firebase.
+## 0.3.0 - 2026-12-24
+- Goblins e chefe, ferreiro com 3 espadas, NPCs, 3 missões, poções, moedas e progresso salvo.
+- Rosto e cabelo do herói.
+- Código de login Google e posição online (exige Firebase).
+- Verificado só a sintaxe; não testado em 3D, aparelho ou Firebase.
+## 0.2.0 - 2026-12-24
+- Corrigido: áreas alagadas fora do rio, teleporte para a ponte, guarda-corpo sem colisão, altura diferente da malha, câmera atravessando casas e troncos.
+- Personagem: joelhos, mãos, ombreiras; idle, caminhada, corrida e salto.
+- Sons sintetizados (música, passos, combate, água, vento, pássaros, animais, interface) com volumes separados.
+- Sombras em tempo real, desligáveis; desligam sozinhas se o jogo ficar lento.
+- Verificado: sintaxe e funções de terreno. Não testado em navegador 3D nem em aparelho.
+## 0.1.0
+- Primeira versão jogável.
