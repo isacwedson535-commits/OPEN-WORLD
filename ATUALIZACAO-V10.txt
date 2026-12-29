@@ -1,7 +1,0 @@
-ATUALIZAÇÃO V10 - CORREÇÃO DE TACADA E ÁUDIO
-
-Envie SOMENTE index.html e sw.js para a raiz do repositório, substituindo os arquivos existentes. Não substitua imagens, Firebase, manifest, ícones ou outros arquivos.
-
-Correções: orientação do taco ajustada para a ponta ficar junto à bola branca e o cabo atrás dela; rotação baseada no vetor de tacada em qualquer ângulo; comprimento visual aumentado; colisões com som mais forte e ataque sonoro curto; cache do service worker atualizado.
-
-Depois do commit, abra o site e recarregue. Se o celular mantiver a versão antiga, feche o app instalado e abra o site novamente para atualizar o cache.
